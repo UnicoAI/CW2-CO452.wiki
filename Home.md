@@ -9,12 +9,12 @@ Welcome to the METAUNIVERSE Game</h1>
 Name:     Marius Boncica    Bucks New ID: 22045429    
 Name:    Martin Konecky     Buck New ID: 
 
-### GitHub Repository:   [CW2-CO452/Game1 at main · UnicoAI/CW2-CO452 (github.com)](https://github.com/UnicoAI/CW2-CO452/tree/main/Game1)
-### GitHub WIKI:                 [METAUNIVERSE GAME CO452 CW2 · UnicoAI/CW2-CO452 Wiki (github.com)](https://github.com/UnicoAI/CW2-CO452/wiki/METAUNIVERSE-GAME-CO452-CW2)
-##** WEB PRESENTATION**
+# GitHub Repository:   [CW2-CO452/Game1 at main · UnicoAI/CW2-CO452 (github.com)](https://github.com/UnicoAI/CW2-CO452/tree/main/Game1)
+# GitHub WIKI:                 [METAUNIVERSE GAME CO452 CW2 · UnicoAI/CW2-CO452 Wiki (github.com)](https://github.com/UnicoAI/CW2-CO452/wiki/METAUNIVERSE-GAME-CO452-CW2)
+ # WEB PRESENTATION
 [Click to View](https://sway.office.com/GuGFPslhnNyFTSsG?ref=Link&loc=play)
 https://sway.office.com/GuGFPslhnNyFTSsG?ref=Link&loc=play
-                       ##  Video Metauniverse Game Playing:
+#  Video Metauniverse Game Playing:
 **[Click to view**](https://screencast-o-matic.com/watch/c0Vq2kVwKKW)
 https://screencast-o-matic.com/watch/c0Vq2kVwKKW
 <img width="533" alt="galaxy1" src="https://user-images.githubusercontent.com/102974083/213534324-c810a87b-125d-420c-81e9-60313dd3b739.png">

@@ -3,7 +3,7 @@
 <H1>
 Welcome to the METAUNIVERSE Game</h1>
 <h1>CO452 Group Project!</H1>
-> > > GAME TITLE:   METAUNIVERSE
+# GAME TITLE:   METAUNIVERSE
 
 **AUTHORS:**           
 Name:     Marius Boncica    Bucks New ID: 22045429    

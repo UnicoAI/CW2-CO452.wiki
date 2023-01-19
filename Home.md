@@ -118,6 +118,7 @@ The Metauniverse Game project was a challenging task because we had to develop t
 It was challenging but we both enjoyed the journey to the end of it even if involved a lot of research about Green foot and learning how to use java and use pre made green foot methods inside our classes.
 More likely there are thinks that we can improve but that will need us to gain more experience coding in green foot and discover different methods and effects that we can create by spending more time on testing code variables.
 
+
 </body>
 </html>
 

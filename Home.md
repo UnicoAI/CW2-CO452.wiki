@@ -13,10 +13,10 @@ Name:    Martin Konecky     Buck New ID: 22045464
  # WEB PRESENTATION
 [Click to View](https://sway.office.com/b0bCY49GeHyZSwiB?ref=Link)
 https://sway.office.com/b0bCY49GeHyZSwiB?ref=Link&loc=play
-#  Video Metauniverse Game Playing:
+#  Video Metauniverse Game Playing Latest Version( Version 2):
 **[Click to view**](https://youtu.be/RnkUMHaQTeg)
 
-https://screencast-o-matic.com/watch/c0Vq2kVwKKW
+
 <img width="533" alt="galaxy1" src="https://user-images.githubusercontent.com/102974083/213534324-c810a87b-125d-420c-81e9-60313dd3b739.png">
 #  GAME TITLE
 

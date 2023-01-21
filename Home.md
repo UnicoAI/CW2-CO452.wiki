@@ -73,6 +73,8 @@ Galaxy3rdLevel Class-- contains instruction and button to redirect to World Clas
 
 
 <img width="119" alt="world classes" src="https://user-images.githubusercontent.com/102974083/213534972-78231439-7092-463f-a64d-2995d0a9af83.png">
+## UML CLASS DIAGRAM
+<img width="1174" alt="UML class Metauniverse" src="https://user-images.githubusercontent.com/102974083/213827959-5bdc7932-f5f9-41cc-8519-9811003dd079.png">
 
 ### ACTORS
 After creating the map, we create the actors as players, enemies and objects floating. 

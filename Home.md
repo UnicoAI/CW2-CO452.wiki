@@ -109,11 +109,11 @@ We add extra functionality to the menu by creating additional classes for each l
 
 ### VIDEO METAUNIVERSE 
 We record our screen while playing all 3 levels of the game and the demonstration can be viewed at this link:
-Video Metauniverse Game Playing Version1 :       
-https://screencast-o-matic.com/watch/c0Vq2kVwKKW
-Video Metauniverse Game Playing Version 2( Latest Version):
-https://youtu.be/RnkUMHaQTeg
-<iframe width="560" height="315" src="https://www.youtube.com/embed/RnkUMHaQTeg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+## Video Metauniverse Game Playing Version1 :       
+### https://screencast-o-matic.com/watch/c0Vq2kVwKKW
+## Video Metauniverse Game Playing Version 2( Latest Version):
+### https://youtu.be/RnkUMHaQTeg
+
 
 We took screenshots of the game to demonstrate that the gamed passed the testing and is fully functional.
 **Menu Enter World**
